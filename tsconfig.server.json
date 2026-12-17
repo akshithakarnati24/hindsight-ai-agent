@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "strict": true,
+    "types": ["node"]
+  },
+  "include": ["server", "scripts/seed-data.ts", "scripts/seed-supabase.ts", "supabase/functions/_shared"],
+  "exclude": ["supabase/functions/_shared/edge"]
+}
