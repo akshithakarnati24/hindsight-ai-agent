@@ -1,0 +1,26 @@
+project_id = "connect-ai"
+
+# Edge Functions. Each function also verifies the caller's JWT and profile role itself.
+[functions.hindsight-retain]
+enabled = true
+verify_jwt = true
+
+[functions.hindsight-recall]
+enabled = true
+verify_jwt = true
+
+[functions.hindsight-reflect]
+enabled = true
+verify_jwt = true
+
+[functions.investigate-incident]
+enabled = true
+verify_jwt = true
+
+[functions.health-check]
+enabled = true
+verify_jwt = true
+
+[functions.admin-create-user]
+enabled = true
+verify_jwt = true
